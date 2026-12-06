@@ -98,17 +98,17 @@ still, and its p-values are already valid at any budget. The adaptive rule itsel
 Gandy (2009). This unit was also withdrawn before implementation.
 
 In each setup, certifying a decision cost more than simply being right. Details:
-[`knowledge/equivalence-band-savings.md`](knowledge/equivalence-band-savings.md),
-[`knowledge/anytime-valid-band.md`](knowledge/anytime-valid-band.md),
-[`knowledge/shap-topk-savings.md`](knowledge/shap-topk-savings.md),
-[`knowledge/permutation-test-savings.md`](knowledge/permutation-test-savings.md).
+[`docs/findings/equivalence-band-savings.md`](docs/findings/equivalence-band-savings.md),
+[`docs/findings/anytime-valid-band.md`](docs/findings/anytime-valid-band.md),
+[`docs/findings/shap-topk-savings.md`](docs/findings/shap-topk-savings.md),
+[`docs/findings/permutation-test-savings.md`](docs/findings/permutation-test-savings.md).
 
 ## Status
 
 The research line is closed. Where adaptive Monte Carlo budgets do save compute,
 the savings come from classical early stopping (curtailment, Besag–Clifford), not
 from the anytime-valid certificate this project set out to test. See
-[`PLAN.md`](PLAN.md).
+[`docs/findings/certificate-tax.md`](docs/findings/certificate-tax.md).
 
 ## The code
 

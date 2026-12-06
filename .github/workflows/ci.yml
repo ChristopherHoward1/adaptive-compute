@@ -7,15 +7,12 @@ on:
       - main
 
 jobs:
-  deterministic-layer:
+  checks:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout
         uses: actions/checkout@v5
-
-      - name: Ensure shellcheck is available
-        run: sudo apt-get update && sudo apt-get install -y shellcheck
 
       - name: Set up Python
         uses: actions/setup-python@v6
@@ -28,11 +25,17 @@ jobs:
           pip install -e .
           pip install ruff mypy pytest
 
-      - name: Set git identity
-        run: git config --global user.email "ci@example.com" && git config --global user.name "CI"
+      - name: Lint
+        run: ruff check .
 
-      - name: Run smoke suite
-        run: bash tests/test-scripts.sh
+      - name: Format
+        run: ruff format --check .
 
-      - name: Run gate
-        run: bash scripts/gate.sh
+      - name: Types
+        run: mypy src
+
+      - name: Tests
+        run: pytest
+
+      - name: Eval self-check
+        run: python -m adaptive_compute.eval --check

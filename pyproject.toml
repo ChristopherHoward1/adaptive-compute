@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "adaptive-compute"
 version = "0.0.0"
-description = "Adaptive Compute — ML/research project (harness-scaffolded)."
+description = "Adaptive Compute — ML/research project."
 requires-python = ">=3.11"
 dependencies = ["numpy"]
 

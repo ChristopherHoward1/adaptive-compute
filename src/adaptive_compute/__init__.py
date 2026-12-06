@@ -1,8 +1,6 @@
-"""Adaptive Compute — research project scaffold.
+"""Adaptive Compute — adaptive Monte Carlo budgets for model evaluation.
 
-Research functionality (adaptive compute, bootstrap logic, SHAP, model
-validation, routing) is intentionally not implemented yet. It will be defined
-and built through the harness loop; see PLAN.md and /1-plan.
+See the repository README for the research question, results, and module map.
 """
 
 __version__ = "0.0.0"

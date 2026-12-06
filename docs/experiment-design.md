@@ -173,4 +173,4 @@ Any of these is a publishable negative result, not a bug to paper over.
 No adaptive algorithm is *built* by this document — it specifies the yardstick.
 The **first implementation unit** is the fixed-budget reference procedure and the
 generators/harness of §1–2 and §6–9, with **no adaptivity**. The adaptive
-procedure of §3 is the unit after that. See [`../PLAN.md`](../PLAN.md) → Now.
+procedure of §3 is the unit after that.
