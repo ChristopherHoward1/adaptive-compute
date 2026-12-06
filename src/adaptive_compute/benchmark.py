@@ -31,8 +31,8 @@ DEFAULT_N_TEST = 2000
 TEST_SEED_OFFSET = 10_000
 FIXED_B_GRID = (32, 64, 128, DEFAULT_B_REF)
 TARGET_SAVINGS_RATIO = 2.0
-RESULTS_MD = Path("work/adaptive-procedure/results.md")
-RESULTS_JSON = Path("work/adaptive-procedure/results.json")
+RESULTS_MD = Path("results/adaptive-procedure/results.md")
+RESULTS_JSON = Path("results/adaptive-procedure/results.json")
 
 
 @dataclass(frozen=True)

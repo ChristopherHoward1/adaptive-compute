@@ -112,7 +112,7 @@ new stopping guarantee. Stated here to fix scope; deferred until H1 is settled.
 - Adaptive *sample* size / sequential hypothesis testing on streaming data
   (regime A above).
 - SHAP or any attribution method (explanation is track 2; see H2).
-- Dynamic inference routing (deferred; see [`../PLAN.md`](../PLAN.md) Decisions).
+- Dynamic inference routing (deferred).
 - Any generic "adaptive compute framework", scheduler, registry, or plugin
   system. The shared abstraction is deferred until a second consumer exists.
 - Wall-clock optimization. Wall-clock is a secondary engineering metric only.
@@ -181,7 +181,7 @@ Alternatives considered and deferred (one line each):
   claims for the mean-CS procedure are vacuous. Any MC-budget claim must target an
   estimand that genuinely needs draws: the reference's tail probability
   `P*(Δ* ≤ δ)`, or a quantity with no closed form such as SHAP. See
-  `knowledge/anytime-valid-band.md`.
+  `docs/findings/anytime-valid-band.md`.
 
 ## 8. Expected failure modes
 
@@ -232,7 +232,6 @@ All three are hypotheses, not findings.
   synthetic generators alone give a stronger falsification test? (Leaning
   synthetic-first; see [`experiment-design.md`](experiment-design.md).)
 - What evidence from v0/v1 would justify pulling dynamic inference routing into
-  this repository versus splitting it out? (Recorded as a deferred decision in
-  [`../PLAN.md`](../PLAN.md).)
+  this repository versus splitting it out? (Deferred.)
 - Does the explanation track (H2) truly reuse the *same* controller, or only a
   similar-looking one? This is the test of whether one repository is correct.

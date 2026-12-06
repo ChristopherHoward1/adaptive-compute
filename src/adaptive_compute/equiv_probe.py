@@ -38,7 +38,7 @@ from adaptive_compute.reference import (
 from adaptive_compute.strata import classify_delta
 from adaptive_compute.sweep import fixed_b_sweep, pareto_verdict
 
-PROBE_DIR = Path("work/equivalence-band-savings")
+PROBE_DIR = Path("results/equivalence-band-savings")
 DIAGNOSTIC_MD = PROBE_DIR / "diagnostic.md"
 VERDICT_MD = PROBE_DIR / "verdict.md"
 PROBE_B = 64

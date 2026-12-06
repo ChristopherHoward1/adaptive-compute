@@ -126,7 +126,7 @@ finding, not a failure.
   inputs*. Shares the "allocate compute by uncertainty" intuition but operates on
   streaming data with genuine sequential/label-availability issues — regime A, not
   our fixed-data MC-budget primitive. This is why routing is deferred and likely a
-  separate repository (see [`../PLAN.md`](../PLAN.md)).
+  separate repository.
 - **Han, Y. et al. (2021). "Dynamic Neural Networks: A Survey." *IEEE TPAMI.***
   Map of the routing/early-exit landscape for when track 3 is revisited.
 

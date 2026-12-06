@@ -34,7 +34,7 @@ CHECK_MCSE_REPLICATIONS = 8
 CHECK_MCSE_RHO = 0.1
 CHECK_ADAPTIVE_BATCH = 64
 CHECK_ADAPTIVE_B_MAX = 1024
-COMPARE_DIR = Path("work/betting-cs-retest")
+COMPARE_DIR = Path("results/betting-cs-retest")
 
 
 def _hard_member_mcse(member: str, replications: int = 6) -> float:
